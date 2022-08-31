@@ -1,11 +1,7 @@
-<details><summary>Does this work?</summary>
-
-[hi](http://google.com)
-
-<details><summary>Does this work part 2?</summary>
+<details><summary>Hello</summary><blockquote>
+  <details><summary>World</summary><blockquote> <!-- comment-->
 
 [hi](http://cnn.com)
 
-</details>
-
-</details>
+  </blockquote></details>
+</blockquote></details>
